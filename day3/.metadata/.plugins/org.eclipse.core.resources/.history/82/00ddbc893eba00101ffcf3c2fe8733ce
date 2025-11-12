@@ -1,0 +1,13 @@
+
+public class WageEmployee extends Employee {
+
+	int hours;
+	int rate;
+	
+	public WageEmployee(String name, double basicSalary) {
+		super(name, basicSalary);
+		
+	}
+
+	
+}

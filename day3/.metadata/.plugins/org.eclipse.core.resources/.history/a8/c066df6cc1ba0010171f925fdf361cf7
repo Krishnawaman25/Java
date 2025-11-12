@@ -1,0 +1,24 @@
+
+public class Manager extends Employee{
+
+	int incentives;
+	public Manager(String name, double basicSalary) {
+		super(name, basicSalary);
+		
+	}
+	
+	@Override
+	public double calculateSalary() {
+		
+		this.incentives=incentives;
+		return basicSalary+this.incentives;
+	}
+	
+	@Override
+	void showDetails() {
+		
+		System.out.println(this.basicSalary);
+		System.out.println(calculateSalary());
+	}
+
+}

@@ -1,0 +1,10 @@
+
+public class WageEmployee extends Employee {
+
+	public WageEmployee(String name, double basicSalary) {
+		super(name, basicSalary);
+		// TODO Auto-generated constructor stub
+	}
+
+	
+}

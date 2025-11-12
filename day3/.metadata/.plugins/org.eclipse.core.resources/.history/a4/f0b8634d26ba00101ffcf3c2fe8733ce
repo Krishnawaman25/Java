@@ -1,0 +1,27 @@
+package geometryapp;
+
+public class Circle extends Shape{
+
+	private float radius;
+//	private String color;
+	
+//	public Circle() {
+//		this.radius = 0.0f;
+//		this.color = null;
+//	}
+
+	public Circle(float radius, String color) {
+
+		this.radius = radius;
+		this.color = color;
+	}
+	
+	public float calculateArea() {
+		
+		return 3.14f*radius*radius;
+	}
+
+	public void draw() {
+		System.out.println("Circle drawn using color "+this.color);
+	}
+}

@@ -1,0 +1,24 @@
+
+public class WageEmployee extends Employee {
+
+	int hours;
+	int rate;
+	
+	public WageEmployee(String name, double basicSalary) {
+		super(name, basicSalary);
+		
+	}
+	
+	@Override
+	public double calculateSalary() {
+		
+		return basicSalary+this.hours*this.rate;
+	}
+
+	@Override
+	void showDetails() {
+		this.hours=hours;
+		this.rate=rate;
+		System.out.println(this.basicSalary);
+	}
+}

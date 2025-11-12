@@ -1,0 +1,23 @@
+package geometryapp;
+
+public class Rectangle {
+
+	private float length;
+	private float breadth;
+	private String color;
+
+	public Rectangle(float length, float breadth, String color) {
+
+		this.radius = radius;
+		this.color = color;
+	}
+	
+	public float calculateArea() {
+		
+		return length*breadth;
+	}
+
+	public void draw() {
+		System.out.println("Circle drawn using color "+this.color);
+	}
+}
